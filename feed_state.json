@@ -116,7 +116,7 @@
     "published": "2025-10-27T19:47:26.000Z",
     "summary": "Claude for Financial Services now supports a native Excel plug-in, new connectors to real-time market, and pre-built skills for modeling, comp analysis, and earnings reports.",
     "title": "Advancing Claude for Financial Services",
-    "updated": "2026-11-17T17:10:23.887Z",
+    "updated": "2026-12-02T03:00:59.128Z",
     "url": "https://www.anthropic.com/news/advancing-claude-for-financial-services"
   },
   "ai-for-science-expands-foundations-research-institutions": {
@@ -276,7 +276,7 @@
     "published": "2026-10-08T22:46:40.537689+00:00",
     "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
     "title": "Introducing the Anthropic Cyber Mission",
-    "updated": "2026-10-13T01:47:02.000Z",
+    "updated": "2026-12-02T03:00:59.134Z",
     "url": "https://www.anthropic.com/news/anthropic-cyber-mission"
   },
   "anthropic-economic-index-connector": {
@@ -740,7 +740,7 @@
     "published": "2026-06-26T12:32:44.000Z",
     "summary": "Anthropic is launching Claude Corps, a national fellowship program for people early in their careers who are passionate about extending the benefits of AI to communities across America.",
     "title": "Introducing Claude Corps",
-    "updated": "2026-10-14T05:13:15.000Z",
+    "updated": "2026-12-02T03:00:59.135Z",
     "url": "https://www.anthropic.com/news/claude-corps"
   },
   "claude-design-anthropic-labs": {
@@ -748,7 +748,7 @@
     "published": "2026-05-28T19:33:59.000Z",
     "summary": "Today, we’re launching Claude Design, a new Anthropic Labs product that lets you collaborate with Claude to create polished visual work like designs, prototypes, slides, one-pagers, and more.",
     "title": "Introducing Claude Design by Anthropic Labs",
-    "updated": "2026-10-15T00:00:22.000Z",
+    "updated": "2026-12-02T02:29:52.899Z",
     "url": "https://www.anthropic.com/news/claude-design-anthropic-labs"
   },
   "claude-discovers-novel-enzyme-system": {
@@ -772,7 +772,7 @@
     "published": "2026-07-01T19:34:43.000Z",
     "summary": "Today we’re launching Claude Fable 5: a Mythos-class model that we’ve made safe for general use.",
     "title": "Claude Fable 5 and Claude Mythos 5",
-    "updated": "2026-11-13T17:02:43.424Z",
+    "updated": "2026-12-02T02:29:52.889Z",
     "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
   },
   "claude-for-creative-work": {
@@ -804,7 +804,7 @@
     "published": "2025-10-21T02:53:49.000Z",
     "summary": "Discover how Claude accelerates life sciences research with new scientific connectors, skills, and improved performance for drug discovery and clinical work.",
     "title": "Claude for Life Sciences",
-    "updated": "2026-10-14T16:13:45.000Z",
+    "updated": "2026-12-02T03:00:59.135Z",
     "url": "https://www.anthropic.com/news/claude-for-life-sciences"
   },
   "claude-for-nonprofits": {
@@ -812,7 +812,7 @@
     "published": "2026-02-09T15:51:38.000Z",
     "summary": "Anthropic launches Claude for Nonprofits to help organizations maximize their impact, featuring free AI training and discounted rates for nonprofits.",
     "title": "Introducing Claude for Nonprofits",
-    "updated": "2026-10-19T23:05:45.000Z",
+    "updated": "2026-12-02T02:29:52.888Z",
     "url": "https://www.anthropic.com/news/claude-for-nonprofits"
   },
   "claude-for-small-business": {
@@ -820,7 +820,7 @@
     "published": "2026-05-14T16:16:25.000Z",
     "summary": "We're launching Claude for Small Business, a package of connectors and ready-to-run workflows that put Claude inside the tools small businesses use every day.",
     "title": "Introducing Claude for Small Business",
-    "updated": "2026-10-15T00:03:16.000Z",
+    "updated": "2026-12-02T02:29:52.887Z",
     "url": "https://www.anthropic.com/news/claude-for-small-business"
   },
   "claude-for-teachers": {
@@ -852,7 +852,7 @@
     "published": "2025-11-20T16:25:50.000Z",
     "summary": "Claude Haiku 4.5, our latest small model, is available today to all users.",
     "title": "Introducing Claude Haiku 4.5",
-    "updated": "2026-09-28T21:52:59.000Z",
+    "updated": "2026-12-02T03:00:59.138Z",
     "url": "https://www.anthropic.com/news/claude-haiku-4-5"
   },
   "claude-in-amazon-bedrock-fedramp-high": {
@@ -908,7 +908,7 @@
     "published": "2026-03-13T20:56:07.000Z",
     "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
     "title": "Introducing Claude Opus 4.5",
-    "updated": "2026-10-14T23:48:16.000Z",
+    "updated": "2026-12-02T03:00:59.133Z",
     "url": "https://www.anthropic.com/news/claude-opus-4-5"
   },
   "claude-opus-4-6": {
@@ -916,7 +916,7 @@
     "published": "2026-03-11T17:28:58.000Z",
     "summary": "We’re upgrading our smartest model. Across agentic coding, computer use, tool use, search, and finance, Opus 4.6 is an industry-leading model, often by wide margin.",
     "title": "Claude Opus 4.6",
-    "updated": "2026-10-14T23:55:44.000Z",
+    "updated": "2026-12-02T03:00:59.137Z",
     "url": "https://www.anthropic.com/news/claude-opus-4-6"
   },
   "claude-opus-4-7": {
@@ -924,7 +924,7 @@
     "published": "2026-05-04T23:23:49.000Z",
     "summary": "Our latest model, Claude Opus 4.7, is now generally available. Opus 4.7 is a notable improvement on Opus 4.6 in advanced software engineering, with particular gains on the most difficult tasks.",
     "title": "Introducing Claude Opus 4.7",
-    "updated": "2026-09-30T04:11:12.000Z",
+    "updated": "2026-12-02T02:29:52.894Z",
     "url": "https://www.anthropic.com/news/claude-opus-4-7"
   },
   "claude-opus-4-8": {
@@ -932,7 +932,7 @@
     "published": "2026-06-01T10:18:23.000Z",
     "summary": "Our latest model, Claude Opus 4.8, is an upgrade to our Opus class of models, with stronger performance across coding, agentic tasks, and professional work, and the consistency to handle long-running work.",
     "title": "Introducing Claude Opus 4.8",
-    "updated": "2026-09-28T21:52:59.000Z",
+    "updated": "2026-12-02T02:29:52.895Z",
     "url": "https://www.anthropic.com/news/claude-opus-4-8"
   },
   "claude-opus-5": {
@@ -940,7 +940,7 @@
     "published": "2026-07-24T18:15:18.188297+00:00",
     "summary": "Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.",
     "title": "Introducing Claude Opus 5",
-    "updated": "2026-10-14T04:55:11.000Z",
+    "updated": "2026-12-02T03:00:59.136Z",
     "url": "https://www.anthropic.com/news/claude-opus-5"
   },
   "claude-partner-network": {
@@ -972,7 +972,7 @@
     "published": "2025-11-20T16:26:28.000Z",
     "summary": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building complex agents, and best model at using computers.",
     "title": "Introducing Claude Sonnet 4.5",
-    "updated": "2026-10-15T06:09:08.000Z",
+    "updated": "2026-12-02T03:00:59.132Z",
     "url": "https://www.anthropic.com/news/claude-sonnet-4-5"
   },
   "claude-sonnet-4-6": {
@@ -980,7 +980,7 @@
     "published": "2026-03-11T17:28:36.000Z",
     "summary": "Claude Sonnet 4.6 is a full upgrade of the model’s skills across coding, computer use, long-reasoning, agent planning, knowledge work, and design.",
     "title": "Introducing Sonnet 4.6",
-    "updated": "2026-10-14T23:56:52.000Z",
+    "updated": "2026-12-02T03:00:59.128Z",
     "url": "https://www.anthropic.com/news/claude-sonnet-4-6"
   },
   "claude-sonnet-5": {
@@ -988,7 +988,7 @@
     "published": "2026-06-30T21:20:30.000Z",
     "summary": "Our most agentic Sonnet yet, with top-tier intelligence for coding and everyday professional work.",
     "title": "Introducing Claude Sonnet 5",
-    "updated": "2026-11-13T22:37:05.598Z",
+    "updated": "2026-12-02T03:00:59.129Z",
     "url": "https://www.anthropic.com/news/claude-sonnet-5"
   },
   "claude-text-watermark": {
@@ -1244,7 +1244,7 @@
     "published": "2026-09-01T20:26:40.332117+00:00",
     "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
     "title": "Developing Enterprise Frontier Safeguards with our customers",
-    "updated": "2026-10-21T19:53:59.000Z",
+    "updated": "2026-12-02T02:29:52.893Z",
     "url": "https://www.anthropic.com/news/enterprise-frontier-safeguards"
   },
   "eu-code-practice": {
@@ -1324,7 +1324,7 @@
     "published": "2026-07-03T00:02:08.145521+00:00",
     "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
     "title": "More details on Fable 5’s cyber safeguards and our jailbreak framework",
-    "updated": "2026-10-14T22:28:28.000Z",
+    "updated": "2026-12-02T13:54:20.757Z",
     "url": "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework"
   },
   "features": {
@@ -1348,7 +1348,7 @@
     "published": "2026-05-07T20:29:52.000Z",
     "summary": "We're releasing ten new Cowork and Claude Code plugins, integrations with the Microsoft 365 suite, new connectors, and an MCP app for financial services and insurance organizations.",
     "title": "Agents for financial services",
-    "updated": "2026-10-15T00:01:51.000Z",
+    "updated": "2026-12-02T03:00:59.130Z",
     "url": "https://www.anthropic.com/news/finance-agents"
   },
   "fine-tune-claude-3-haiku": {
@@ -1476,7 +1476,7 @@
     "published": "2026-04-09T20:25:31.000Z",
     "summary": "Introducing Claude for Healthcare with HIPAA-ready infrastructure, plus expanded Life Sciences tools for clinical trials and regulatory submissions. New connectors to CMS, Medidata, and ClinicalTrials.gov.",
     "title": "Advancing Claude in healthcare and the life sciences",
-    "updated": "2026-10-14T23:54:41.000Z",
+    "updated": "2026-12-02T03:00:59.131Z",
     "url": "https://www.anthropic.com/news/healthcare-life-sciences"
   },
   "higher-limits-spacex": {
@@ -1956,7 +1956,7 @@
     "published": "2026-07-01T19:40:52.000Z",
     "summary": "Anthropic is redeploying Claude Fable 5 starting July 1 following the lifting of export controls, with updated cybersecurity safeguards and a new industry jailbreak framework.",
     "title": "Redeploying Claude Fable 5",
-    "updated": "2026-10-14T22:26:11.000Z",
+    "updated": "2026-12-02T13:54:59.950Z",
     "url": "https://www.anthropic.com/news/redeploying-fable-5"
   },
   "reed-hastings": {
