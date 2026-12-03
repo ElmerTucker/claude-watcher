@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://elmertucker.github.io/claude-watcher/</id>
   <title>Anthropic News (unofficial)</title>
-  <updated>2026-11-20T17:28:38.511430+00:00</updated>
+  <updated>2026-12-03T23:25:36.394116+00:00</updated>
   <author>
     <name>Anthropic</name>
   </author>
@@ -11,6 +11,16 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <logo>https://www.anthropic.com/favicon.ico</logo>
   <subtitle>Announcements from anthropic.com/news, built hourly from the sitemap.</subtitle>
+  <entry>
+    <id>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</id>
+    <title>Joint statement on transition to post-quantum cryptography</title>
+    <updated>2026-12-03T23:14:46.823000+00:00</updated>
+    <content>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</content>
+    <link href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"/>
+    <link href="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"/>
+    <summary>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</summary>
+    <published>2026-12-03T23:25:36.394116+00:00</published>
+  </entry>
   <entry>
     <id>https://www.anthropic.com/news/ipo-close</id>
     <title>Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement</title>
@@ -500,15 +510,5 @@
     <link href="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20ShapeArrow&amp;backgroundColor=cactus"/>
     <summary>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</summary>
     <published>2026-07-23T19:07:58.275126+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.anthropic.com/news/economic-futures-research-fund-agenda</id>
-    <title>Supporting ambitious external research through the Anthropic Economic Futures Research Fund</title>
-    <updated>2026-11-13T22:37:05.603000+00:00</updated>
-    <content>We’re committing $200 million to the Anthropic Economic Futures Research Fund to support ambitious external research.</content>
-    <link href="https://www.anthropic.com/news/economic-futures-research-fund-agenda"/>
-    <link href="https://cdn.sanity.io/images/4zrzovbb/website/303a79341c6210020de254eaabc259548d27ba58-1200x630.jpg"/>
-    <summary>We’re committing $200 million to the Anthropic Economic Futures Research Fund to support ambitious external research.</summary>
-    <published>2026-07-22T17:12:31.841723+00:00</published>
   </entry>
 </feed>
