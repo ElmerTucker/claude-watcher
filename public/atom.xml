@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://elmertucker.github.io/claude-watcher/</id>
   <title>Anthropic News (unofficial)</title>
-  <updated>2026-12-05T21:04:39.754972+00:00</updated>
+  <updated>2026-12-11T06:20:46.978766+00:00</updated>
   <author>
     <name>Anthropic</name>
   </author>
@@ -11,6 +11,16 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <logo>https://www.anthropic.com/favicon.ico</logo>
   <subtitle>Announcements from anthropic.com/news, built hourly from the sitemap.</subtitle>
+  <entry>
+    <id>https://www.anthropic.com/news/risk-report-updates</id>
+    <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+    <updated>2026-12-11T00:24:09.783000+00:00</updated>
+    <content>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</content>
+    <link href="https://www.anthropic.com/news/risk-report-updates"/>
+    <link href="https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"/>
+    <summary>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</summary>
+    <published>2026-12-11T06:20:46.978766+00:00</published>
+  </entry>
   <entry>
     <id>https://www.anthropic.com/news/joint-statement-cryptography</id>
     <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
@@ -500,15 +510,5 @@
     <link href="https://cdn.sanity.io/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"/>
     <summary>Cognizant embeds Claude across its platforms, with 30,000+ associates trained, and becomes a Global Premier Partner in the Claude Partner Network.</summary>
     <published>2026-07-27T16:13:18.958629+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.anthropic.com/news/claude-opus-5</id>
-    <title>Introducing Claude Opus 5</title>
-    <updated>2026-12-02T03:00:59.136000+00:00</updated>
-    <content>Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.</content>
-    <link href="https://www.anthropic.com/news/claude-opus-5"/>
-    <link href="https://cdn.sanity.io/images/4zrzovbb/website/54b7ab1d2c2521f83ae5d2da5f9d99321c370d24-2880x1620.png"/>
-    <summary>Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.</summary>
-    <published>2026-07-24T18:15:18.188297+00:00</published>
   </entry>
 </feed>
