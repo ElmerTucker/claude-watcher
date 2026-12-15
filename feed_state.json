@@ -1724,7 +1724,7 @@
     "published": "2026-08-27T23:30:46.725497+00:00",
     "summary": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.",
     "title": "Previewing the Model Hardware Standard",
-    "updated": "2026-12-11T14:50:25.779Z",
+    "updated": "2026-12-14T23:39:09.531Z",
     "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
   },
   "model-safety-bug-bounty": {
@@ -1854,6 +1854,14 @@
     "title": "Paul Smith to join Anthropic as Chief Commercial Officer",
     "updated": "2026-10-13T22:13:05.000Z",
     "url": "https://www.anthropic.com/news/paul-smith-to-join-anthropic"
+  },
+  "physical-ai": {
+    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+    "published": "2026-12-15T08:12:20.491293+00:00",
+    "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+    "title": "Physical AI",
+    "updated": "2026-12-15T08:12:20.491293+00:00",
+    "url": "https://www.anthropic.com/news/physical-ai"
   },
   "policy": {
     "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",

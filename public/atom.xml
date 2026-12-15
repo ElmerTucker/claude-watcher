@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://elmertucker.github.io/claude-watcher/</id>
   <title>Anthropic News (unofficial)</title>
-  <updated>2026-12-11T06:20:46.978766+00:00</updated>
+  <updated>2026-12-15T08:12:20.491293+00:00</updated>
   <author>
     <name>Anthropic</name>
   </author>
@@ -11,6 +11,16 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <logo>https://www.anthropic.com/favicon.ico</logo>
   <subtitle>Announcements from anthropic.com/news, built hourly from the sitemap.</subtitle>
+  <entry>
+    <id>https://www.anthropic.com/news/physical-ai</id>
+    <title>Physical AI</title>
+    <updated>2026-12-15T08:12:20.491293+00:00</updated>
+    <content>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</content>
+    <link href="https://www.anthropic.com/news/physical-ai"/>
+    <link href="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"/>
+    <summary>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</summary>
+    <published>2026-12-15T08:12:20.491293+00:00</published>
+  </entry>
   <entry>
     <id>https://www.anthropic.com/news/risk-report-updates</id>
     <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
@@ -424,7 +434,7 @@
   <entry>
     <id>https://www.anthropic.com/news/model-hardware-standard-research-preview</id>
     <title>Previewing the Model Hardware Standard</title>
-    <updated>2026-12-11T14:50:25.779000+00:00</updated>
+    <updated>2026-12-14T23:39:09.531000+00:00</updated>
     <content>Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.</content>
     <link href="https://www.anthropic.com/news/model-hardware-standard-research-preview"/>
     <link href="https://cdn.sanity.io/images/4zrzovbb/website/ebfc315e9854ada0b6bae009ffd9c63c41f9a5ab-1280x720.png"/>
@@ -500,15 +510,5 @@
     <link href="https://cdn.sanity.io/images/4zrzovbb/website/62993bb857986e2808c2a75024f384e7b85312b6-2400x1254.png"/>
     <summary>Anthropic CEO Dario Amodei on open-weights models</summary>
     <published>2026-07-27T22:01:56.416260+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.anthropic.com/news/cognizant-anthropic</id>
-    <title>Expanding our partnership with Cognizant | Anthropic</title>
-    <updated>2026-10-14T17:03:22+00:00</updated>
-    <content>Cognizant embeds Claude across its platforms, with 30,000+ associates trained, and becomes a Global Premier Partner in the Claude Partner Network.</content>
-    <link href="https://www.anthropic.com/news/cognizant-anthropic"/>
-    <link href="https://cdn.sanity.io/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"/>
-    <summary>Cognizant embeds Claude across its platforms, with 30,000+ associates trained, and becomes a Global Premier Partner in the Claude Partner Network.</summary>
-    <published>2026-07-27T16:13:18.958629+00:00</published>
   </entry>
 </feed>
