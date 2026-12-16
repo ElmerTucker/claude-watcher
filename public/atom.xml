@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://elmertucker.github.io/claude-watcher/</id>
   <title>Anthropic News (unofficial)</title>
-  <updated>2026-12-15T08:12:20.491293+00:00</updated>
+  <updated>2026-12-16T04:02:41.427565+00:00</updated>
   <author>
     <name>Anthropic</name>
   </author>
@@ -11,6 +11,26 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <logo>https://www.anthropic.com/favicon.ico</logo>
   <subtitle>Announcements from anthropic.com/news, built hourly from the sitemap.</subtitle>
+  <entry>
+    <id>https://www.anthropic.com/news/policy-principles-embedded-evaluators</id>
+    <title>Policy principles for embedding independent evaluators in frontier AI companies</title>
+    <updated>2026-12-15T21:35:30.333000+00:00</updated>
+    <content>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</content>
+    <link href="https://www.anthropic.com/news/policy-principles-embedded-evaluators"/>
+    <link href="https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg"/>
+    <summary>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</summary>
+    <published>2026-12-16T04:02:41.427565+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</id>
+    <title>Disrupting a deceptive recruitment operation</title>
+    <updated>2026-12-15T19:10:55.553000+00:00</updated>
+    <content>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</content>
+    <link href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"/>
+    <link href="https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"/>
+    <summary>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</summary>
+    <published>2026-12-16T04:02:40.780306+00:00</published>
+  </entry>
   <entry>
     <id>https://www.anthropic.com/news/physical-ai</id>
     <title>Physical AI</title>
@@ -24,7 +44,7 @@
   <entry>
     <id>https://www.anthropic.com/news/risk-report-updates</id>
     <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
-    <updated>2026-12-11T00:24:09.783000+00:00</updated>
+    <updated>2026-12-15T19:04:52.121000+00:00</updated>
     <content>We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</content>
     <link href="https://www.anthropic.com/news/risk-report-updates"/>
     <link href="https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"/>
@@ -434,7 +454,7 @@
   <entry>
     <id>https://www.anthropic.com/news/model-hardware-standard-research-preview</id>
     <title>Previewing the Model Hardware Standard</title>
-    <updated>2026-12-14T23:39:09.531000+00:00</updated>
+    <updated>2026-12-15T22:40:33.548000+00:00</updated>
     <content>Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.</content>
     <link href="https://www.anthropic.com/news/model-hardware-standard-research-preview"/>
     <link href="https://cdn.sanity.io/images/4zrzovbb/website/ebfc315e9854ada0b6bae009ffd9c63c41f9a5ab-1280x720.png"/>
@@ -490,25 +510,5 @@
     <link href="https://cdn.sanity.io/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"/>
     <summary>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</summary>
     <published>2026-08-04T17:41:32.722109+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals</id>
-    <title>Investigating three real-world incidents in our cybersecurity evaluations</title>
-    <updated>2026-11-13T22:37:05.585000+00:00</updated>
-    <content>In a review of our cybersecurity evaluation transcripts, we found three incidents in which a Claude model reached the internet from within or while interacting with a third-party evaluation environment, and then gained unauthorized access to the real systems of three different organizations.  Below we describe what happened, how it happened, and what we’re changing. We encourage other AI labs to perform similar reviews.</content>
-    <link href="https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"/>
-    <link href="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Lock&amp;backgroundColor=heather"/>
-    <summary>In a review of our cybersecurity evaluation transcripts, we found three incidents in which a Claude model reached the internet from within or while interacting with a third-party evaluation environment, and then gained unauthorized access to the real systems of three different organizations.  Below we describe what happened, how it happened, and what we’re changing. We encourage other AI labs to perform similar reviews.</summary>
-    <published>2026-07-31T02:23:32.882031+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.anthropic.com/news/position-open-weights-models</id>
-    <title>Our position on open-weights models</title>
-    <updated>2026-09-30T04:11:13+00:00</updated>
-    <content>Anthropic CEO Dario Amodei on open-weights models</content>
-    <link href="https://www.anthropic.com/news/position-open-weights-models"/>
-    <link href="https://cdn.sanity.io/images/4zrzovbb/website/62993bb857986e2808c2a75024f384e7b85312b6-2400x1254.png"/>
-    <summary>Anthropic CEO Dario Amodei on open-weights models</summary>
-    <published>2026-07-27T22:01:56.416260+00:00</published>
   </entry>
 </feed>

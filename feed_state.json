@@ -1143,6 +1143,14 @@
     "updated": "2026-10-20T03:28:51.000Z",
     "url": "https://www.anthropic.com/news/disrupting-AI-espionage"
   },
+  "disrupting-deceptive-recruitment-russia": {
+    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+    "published": "2026-12-16T04:02:40.780306+00:00",
+    "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+    "title": "Disrupting a deceptive recruitment operation",
+    "updated": "2026-12-15T19:10:55.553Z",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  },
   "distillation-defenses": {
     "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/a5934d1ae8428b2a97fae1963a5f427594fc7202-1200x630.jpg",
     "published": "2026-10-20T18:16:22.809845+00:00",
@@ -1724,7 +1732,7 @@
     "published": "2026-08-27T23:30:46.725497+00:00",
     "summary": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.",
     "title": "Previewing the Model Hardware Standard",
-    "updated": "2026-12-14T23:39:09.531Z",
+    "updated": "2026-12-15T22:40:33.548Z",
     "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
   },
   "model-safety-bug-bounty": {
@@ -1870,6 +1878,14 @@
     "title": "Policy",
     "updated": "2026-10-20T18:16:26.282435+00:00",
     "url": "https://www.anthropic.com/news/policy"
+  },
+  "policy-principles-embedded-evaluators": {
+    "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
+    "published": "2026-12-16T04:02:41.427565+00:00",
+    "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "updated": "2026-12-15T21:35:30.333Z",
+    "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
   },
   "policy-recap-q4-2023": {
     "image": "https://cdn.sanity.io/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
@@ -2028,7 +2044,7 @@
     "published": "2026-12-11T06:20:46.978766+00:00",
     "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
     "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-    "updated": "2026-12-11T00:24:09.783Z",
+    "updated": "2026-12-15T19:04:52.121Z",
     "url": "https://www.anthropic.com/news/risk-report-updates"
   },
   "roadshow-launch": {

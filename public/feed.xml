@@ -13,7 +13,23 @@
       <link>https://elmertucker.github.io/claude-watcher/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:12:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:02:41 +0000</lastBuildDate>
+    <item>
+      <title>Policy principles for embedding independent evaluators in frontier AI companies</title>
+      <link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
+      <description>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/policy-principles-embedded-evaluators</guid>
+      <enclosure url="https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 04:02:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Disrupting a deceptive recruitment operation</title>
+      <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+      <description>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
+      <enclosure url="https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 04:02:40 +0000</pubDate>
+    </item>
     <item>
       <title>Physical AI</title>
       <link>https://www.anthropic.com/news/physical-ai</link>
@@ -397,22 +413,6 @@
       <guid isPermaLink="true">https://www.anthropic.com/news/tino-cuellar</guid>
       <enclosure url="https://cdn.sanity.io/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 04 Aug 2026 17:41:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Investigating three real-world incidents in our cybersecurity evaluations</title>
-      <link>https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals</link>
-      <description>In a review of our cybersecurity evaluation transcripts, we found three incidents in which a Claude model reached the internet from within or while interacting with a third-party evaluation environment, and then gained unauthorized access to the real systems of three different organizations.  Below we describe what happened, how it happened, and what we’re changing. We encourage other AI labs to perform similar reviews.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals</guid>
-      <enclosure url="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Lock&amp;backgroundColor=heather" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 31 Jul 2026 02:23:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Our position on open-weights models</title>
-      <link>https://www.anthropic.com/news/position-open-weights-models</link>
-      <description>Anthropic CEO Dario Amodei on open-weights models</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/position-open-weights-models</guid>
-      <enclosure url="https://cdn.sanity.io/images/4zrzovbb/website/62993bb857986e2808c2a75024f384e7b85312b6-2400x1254.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 27 Jul 2026 22:01:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
