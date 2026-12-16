@@ -1148,7 +1148,7 @@
     "published": "2026-12-16T04:02:40.780306+00:00",
     "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
     "title": "Disrupting a deceptive recruitment operation",
-    "updated": "2026-12-15T19:10:55.553Z",
+    "updated": "2026-12-16T16:34:18.781Z",
     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
   },
   "distillation-defenses": {
@@ -1727,12 +1727,20 @@
     "updated": "2026-10-06T18:11:42.000Z",
     "url": "https://www.anthropic.com/news/model-context-protocol"
   },
+  "model-hardware-standard-arm": {
+    "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+    "published": "2026-12-16T22:51:31.006167+00:00",
+    "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "updated": "2026-12-16T15:50:13.276Z",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+  },
   "model-hardware-standard-research-preview": {
     "image": "https://cdn.sanity.io/images/4zrzovbb/website/ebfc315e9854ada0b6bae009ffd9c63c41f9a5ab-1280x720.png",
     "published": "2026-08-27T23:30:46.725497+00:00",
     "summary": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.",
     "title": "Previewing the Model Hardware Standard",
-    "updated": "2026-12-15T22:40:33.548Z",
+    "updated": "2026-12-16T15:59:16.417Z",
     "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
   },
   "model-safety-bug-bounty": {

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://elmertucker.github.io/claude-watcher/</id>
   <title>Anthropic News (unofficial)</title>
-  <updated>2026-12-16T04:02:41.427565+00:00</updated>
+  <updated>2026-12-16T22:51:31.006167+00:00</updated>
   <author>
     <name>Anthropic</name>
   </author>
@@ -11,6 +11,16 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <logo>https://www.anthropic.com/favicon.ico</logo>
   <subtitle>Announcements from anthropic.com/news, built hourly from the sitemap.</subtitle>
+  <entry>
+    <id>https://www.anthropic.com/news/model-hardware-standard-arm</id>
+    <title>Advancing the Model Hardware Standard with Arm</title>
+    <updated>2026-12-16T15:50:13.276000+00:00</updated>
+    <content>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</content>
+    <link href="https://www.anthropic.com/news/model-hardware-standard-arm"/>
+    <link href="https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg"/>
+    <summary>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</summary>
+    <published>2026-12-16T22:51:31.006167+00:00</published>
+  </entry>
   <entry>
     <id>https://www.anthropic.com/news/policy-principles-embedded-evaluators</id>
     <title>Policy principles for embedding independent evaluators in frontier AI companies</title>
@@ -24,7 +34,7 @@
   <entry>
     <id>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</id>
     <title>Disrupting a deceptive recruitment operation</title>
-    <updated>2026-12-15T19:10:55.553000+00:00</updated>
+    <updated>2026-12-16T16:34:18.781000+00:00</updated>
     <content>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</content>
     <link href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"/>
     <link href="https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"/>
@@ -454,7 +464,7 @@
   <entry>
     <id>https://www.anthropic.com/news/model-hardware-standard-research-preview</id>
     <title>Previewing the Model Hardware Standard</title>
-    <updated>2026-12-15T22:40:33.548000+00:00</updated>
+    <updated>2026-12-16T15:59:16.417000+00:00</updated>
     <content>Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.</content>
     <link href="https://www.anthropic.com/news/model-hardware-standard-research-preview"/>
     <link href="https://cdn.sanity.io/images/4zrzovbb/website/ebfc315e9854ada0b6bae009ffd9c63c41f9a5ab-1280x720.png"/>
@@ -500,15 +510,5 @@
     <link href="https://www.anthropic.com/api/opengraph-illustration?name=Node%20Bird&amp;backgroundColor=heather"/>
     <summary>We’re making updates to Claude Fable 5’s biology safeguards in a way that substantially reduces fallbacks.</summary>
     <published>2026-08-07T03:46:47.466623+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.anthropic.com/news/tino-cuellar</id>
-    <title>Tino Cuellar joins Anthropic as Chief Global Affairs Officer</title>
-    <updated>2026-09-28T03:21:37+00:00</updated>
-    <content>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</content>
-    <link href="https://www.anthropic.com/news/tino-cuellar"/>
-    <link href="https://cdn.sanity.io/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg"/>
-    <summary>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</summary>
-    <published>2026-08-04T17:41:32.722109+00:00</published>
   </entry>
 </feed>

@@ -13,7 +13,15 @@
       <link>https://elmertucker.github.io/claude-watcher/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:02:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:51:31 +0000</lastBuildDate>
+    <item>
+      <title>Advancing the Model Hardware Standard with Arm</title>
+      <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+      <description>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
+      <enclosure url="https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 22:51:31 +0000</pubDate>
+    </item>
     <item>
       <title>Policy principles for embedding independent evaluators in frontier AI companies</title>
       <link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
@@ -405,14 +413,6 @@
       <guid isPermaLink="true">https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards</guid>
       <enclosure url="https://www.anthropic.com/api/opengraph-illustration?name=Node%20Bird&amp;backgroundColor=heather" length="0" type="image/jpeg"/>
       <pubDate>Fri, 07 Aug 2026 03:46:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tino Cuellar joins Anthropic as Chief Global Affairs Officer</title>
-      <link>https://www.anthropic.com/news/tino-cuellar</link>
-      <description>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/tino-cuellar</guid>
-      <enclosure url="https://cdn.sanity.io/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 04 Aug 2026 17:41:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
