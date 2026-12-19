@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://elmertucker.github.io/claude-watcher/</id>
   <title>Anthropic News (unofficial)</title>
-  <updated>2026-12-16T22:51:31.006167+00:00</updated>
+  <updated>2026-12-19T01:51:00.387314+00:00</updated>
   <author>
     <name>Anthropic</name>
   </author>
@@ -11,6 +11,16 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <logo>https://www.anthropic.com/favicon.ico</logo>
   <subtitle>Announcements from anthropic.com/news, built hourly from the sitemap.</subtitle>
+  <entry>
+    <id>https://www.anthropic.com/news/expanding-safeguards-ai-research</id>
+    <title>Expanding our safeguards on AI research</title>
+    <updated>2026-12-19T01:40:05.251000+00:00</updated>
+    <content>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</content>
+    <link href="https://www.anthropic.com/news/expanding-safeguards-ai-research"/>
+    <link href="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop"/>
+    <summary>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</summary>
+    <published>2026-12-19T01:51:00.387314+00:00</published>
+  </entry>
   <entry>
     <id>https://www.anthropic.com/news/model-hardware-standard-arm</id>
     <title>Advancing the Model Hardware Standard with Arm</title>
@@ -34,7 +44,7 @@
   <entry>
     <id>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</id>
     <title>Disrupting a deceptive recruitment operation</title>
-    <updated>2026-12-16T16:34:18.781000+00:00</updated>
+    <updated>2026-12-18T23:46:46.848000+00:00</updated>
     <content>Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.</content>
     <link href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"/>
     <link href="https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp"/>
@@ -500,15 +510,5 @@
     <link href="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Quill&amp;backgroundColor=heather"/>
     <summary>Future Claude models will generate text that contains a watermark. This is a way of determining the likelihood that Claude was involved in writing the text, and we, along with several other major AI providers, are implementing this change to comply with the EU AI Act.  In this article, we share answers to some of the questions we’ve received about how our chosen watermarking method works, whether it affects Claude’s outputs, and why we’re making this change.</summary>
     <published>2026-08-14T19:44:00.948060+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards</id>
-    <title>Improving Fable 5 Safeguards</title>
-    <updated>2026-11-13T22:37:05.617000+00:00</updated>
-    <content>We’re making updates to Claude Fable 5’s biology safeguards in a way that substantially reduces fallbacks.</content>
-    <link href="https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards"/>
-    <link href="https://www.anthropic.com/api/opengraph-illustration?name=Node%20Bird&amp;backgroundColor=heather"/>
-    <summary>We’re making updates to Claude Fable 5’s biology safeguards in a way that substantially reduces fallbacks.</summary>
-    <published>2026-08-07T03:46:47.466623+00:00</published>
   </entry>
 </feed>

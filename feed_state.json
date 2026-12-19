@@ -1148,7 +1148,7 @@
     "published": "2026-12-16T04:02:40.780306+00:00",
     "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
     "title": "Disrupting a deceptive recruitment operation",
-    "updated": "2026-12-16T16:34:18.781Z",
+    "updated": "2026-12-18T23:46:46.848Z",
     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
   },
   "distillation-defenses": {
@@ -1310,6 +1310,14 @@
     "title": "Expanding Project Glasswing",
     "updated": "2026-10-19T23:06:30.000Z",
     "url": "https://www.anthropic.com/news/expanding-project-glasswing"
+  },
+  "expanding-safeguards-ai-research": {
+    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+    "published": "2026-12-19T01:51:00.387314+00:00",
+    "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+    "title": "Expanding our safeguards on AI research",
+    "updated": "2026-12-19T01:40:05.251Z",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
   },
   "expanding-support-for-scientists": {
     "image": "https://www.anthropic.com/api/opengraph-illustration?name=Hand%20HeadNodeThink&backgroundColor=olive",

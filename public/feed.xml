@@ -13,7 +13,15 @@
       <link>https://elmertucker.github.io/claude-watcher/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:51:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:51:00 +0000</lastBuildDate>
+    <item>
+      <title>Expanding our safeguards on AI research</title>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <description>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+      <enclosure url="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop" length="0" type="image/jpeg"/>
+      <pubDate>Sat, 19 Dec 2026 01:51:00 +0000</pubDate>
+    </item>
     <item>
       <title>Advancing the Model Hardware Standard with Arm</title>
       <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
@@ -405,14 +413,6 @@
       <guid isPermaLink="true">https://www.anthropic.com/news/claude-text-watermark</guid>
       <enclosure url="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Quill&amp;backgroundColor=heather" length="0" type="image/jpeg"/>
       <pubDate>Fri, 14 Aug 2026 19:44:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Improving Fable 5 Safeguards</title>
-      <link>https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards</link>
-      <description>We’re making updates to Claude Fable 5’s biology safeguards in a way that substantially reduces fallbacks.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards</guid>
-      <enclosure url="https://www.anthropic.com/api/opengraph-illustration?name=Node%20Bird&amp;backgroundColor=heather" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 07 Aug 2026 03:46:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
