@@ -13,7 +13,15 @@
       <link>https://elmertucker.github.io/claude-watcher/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:51:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:24:59 +0000</lastBuildDate>
+    <item>
+      <title>Updating Claude’s constitution</title>
+      <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+      <description>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+      <enclosure url="https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 21 Dec 2026 23:24:59 +0000</pubDate>
+    </item>
     <item>
       <title>Expanding our safeguards on AI research</title>
       <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
@@ -405,14 +413,6 @@
       <guid isPermaLink="true">https://www.anthropic.com/news/wellbeing-research-grants</guid>
       <enclosure url="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20HeadFlower&amp;backgroundColor=heather" length="0" type="image/jpeg"/>
       <pubDate>Tue, 25 Aug 2026 16:31:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Claude's text watermarking works</title>
-      <link>https://www.anthropic.com/news/claude-text-watermark</link>
-      <description>Future Claude models will generate text that contains a watermark. This is a way of determining the likelihood that Claude was involved in writing the text, and we, along with several other major AI providers, are implementing this change to comply with the EU AI Act.  In this article, we share answers to some of the questions we’ve received about how our chosen watermarking method works, whether it affects Claude’s outputs, and why we’re making this change.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/claude-text-watermark</guid>
-      <enclosure url="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Quill&amp;backgroundColor=heather" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 14 Aug 2026 19:44:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

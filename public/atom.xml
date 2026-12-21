@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://elmertucker.github.io/claude-watcher/</id>
   <title>Anthropic News (unofficial)</title>
-  <updated>2026-12-19T01:51:00.387314+00:00</updated>
+  <updated>2026-12-21T23:24:59.466412+00:00</updated>
   <author>
     <name>Anthropic</name>
   </author>
@@ -11,6 +11,16 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <logo>https://www.anthropic.com/favicon.ico</logo>
   <subtitle>Announcements from anthropic.com/news, built hourly from the sitemap.</subtitle>
+  <entry>
+    <id>https://www.anthropic.com/news/updating-claudes-constitution</id>
+    <title>Updating Claude’s constitution</title>
+    <updated>2026-12-21T18:40:56.003000+00:00</updated>
+    <content>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</content>
+    <link href="https://www.anthropic.com/news/updating-claudes-constitution"/>
+    <link href="https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg"/>
+    <summary>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</summary>
+    <published>2026-12-21T23:24:59.466412+00:00</published>
+  </entry>
   <entry>
     <id>https://www.anthropic.com/news/expanding-safeguards-ai-research</id>
     <title>Expanding our safeguards on AI research</title>
@@ -500,15 +510,5 @@
     <link href="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20HeadFlower&amp;backgroundColor=heather"/>
     <summary>Anthropic is launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.</summary>
     <published>2026-08-25T16:31:00.565913+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.anthropic.com/news/claude-text-watermark</id>
-    <title>How Claude's text watermarking works</title>
-    <updated>2026-11-13T18:29:31.569000+00:00</updated>
-    <content>Future Claude models will generate text that contains a watermark. This is a way of determining the likelihood that Claude was involved in writing the text, and we, along with several other major AI providers, are implementing this change to comply with the EU AI Act.  In this article, we share answers to some of the questions we’ve received about how our chosen watermarking method works, whether it affects Claude’s outputs, and why we’re making this change.</content>
-    <link href="https://www.anthropic.com/news/claude-text-watermark"/>
-    <link href="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Quill&amp;backgroundColor=heather"/>
-    <summary>Future Claude models will generate text that contains a watermark. This is a way of determining the likelihood that Claude was involved in writing the text, and we, along with several other major AI providers, are implementing this change to comply with the EU AI Act.  In this article, we share answers to some of the questions we’ve received about how our chosen watermarking method works, whether it affects Claude’s outputs, and why we’re making this change.</summary>
-    <published>2026-08-14T19:44:00.948060+00:00</published>
   </entry>
 </feed>
