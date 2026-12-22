@@ -13,7 +13,15 @@
       <link>https://elmertucker.github.io/claude-watcher/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:24:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:18:45 +0000</lastBuildDate>
+    <item>
+      <title>Piloting a speed limit on AI self-improvement</title>
+      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+      <description>What we learned from holding a new frontier model back from capabilities research for 14 days.</description>
+      <guid isPermaLink="true">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
+      <enclosure url="https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 05:18:45 +0000</pubDate>
+    </item>
     <item>
       <title>Updating Claude’s constitution</title>
       <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
@@ -405,14 +413,6 @@
       <guid isPermaLink="true">https://www.anthropic.com/news/expanding-support-for-scientists</guid>
       <enclosure url="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20HeadNodeThink&amp;backgroundColor=olive" length="0" type="image/jpeg"/>
       <pubDate>Thu, 27 Aug 2026 23:30:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Funding better evaluations of AI’s impact on wellbeing</title>
-      <link>https://www.anthropic.com/news/wellbeing-research-grants</link>
-      <description>Anthropic is launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.</description>
-      <guid isPermaLink="true">https://www.anthropic.com/news/wellbeing-research-grants</guid>
-      <enclosure url="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20HeadFlower&amp;backgroundColor=heather" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 25 Aug 2026 16:31:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

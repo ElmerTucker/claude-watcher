@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://elmertucker.github.io/claude-watcher/</id>
   <title>Anthropic News (unofficial)</title>
-  <updated>2026-12-21T23:24:59.466412+00:00</updated>
+  <updated>2026-12-22T05:18:45.776694+00:00</updated>
   <author>
     <name>Anthropic</name>
   </author>
@@ -11,6 +11,16 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <logo>https://www.anthropic.com/favicon.ico</logo>
   <subtitle>Announcements from anthropic.com/news, built hourly from the sitemap.</subtitle>
+  <entry>
+    <id>https://www.anthropic.com/news/piloting-a-speed-limit</id>
+    <title>Piloting a speed limit on AI self-improvement</title>
+    <updated>2026-12-22T00:51:34.562000+00:00</updated>
+    <content>What we learned from holding a new frontier model back from capabilities research for 14 days.</content>
+    <link href="https://www.anthropic.com/news/piloting-a-speed-limit"/>
+    <link href="https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg"/>
+    <summary>What we learned from holding a new frontier model back from capabilities research for 14 days.</summary>
+    <published>2026-12-22T05:18:45.776694+00:00</published>
+  </entry>
   <entry>
     <id>https://www.anthropic.com/news/updating-claudes-constitution</id>
     <title>Updating Claude’s constitution</title>
@@ -500,15 +510,5 @@
     <link href="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20HeadNodeThink&amp;backgroundColor=olive"/>
     <summary>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.</summary>
     <published>2026-08-27T23:30:46.052570+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.anthropic.com/news/wellbeing-research-grants</id>
-    <title>Funding better evaluations of AI’s impact on wellbeing</title>
-    <updated>2026-12-01T19:44:02.557000+00:00</updated>
-    <content>Anthropic is launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.</content>
-    <link href="https://www.anthropic.com/news/wellbeing-research-grants"/>
-    <link href="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20HeadFlower&amp;backgroundColor=heather"/>
-    <summary>Anthropic is launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.</summary>
-    <published>2026-08-25T16:31:00.565913+00:00</published>
   </entry>
 </feed>
